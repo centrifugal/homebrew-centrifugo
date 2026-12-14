@@ -5,20 +5,20 @@
 class Centrifugo < Formula
   desc "Scalable real-time messaging server in a language-agnostic way"
   homepage "https://github.com/centrifugal/centrifugo"
-  version "6.10.5"
+  version "6.10.6"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/centrifugal/centrifugo/releases/download/v6.10.5/centrifugo_6.10.5_darwin_amd64.tar.gz"
-      sha256 "630c0107b2cd80c9d4abb36f2d28a3b232d918b1bb6d524f566dffad18d9ab54"
+      url "https://github.com/centrifugal/centrifugo/releases/download/v6.10.6/centrifugo_6.10.6_darwin_amd64.tar.gz"
+      sha256 "6d9644296ab87b684dfddfc49afc44b04e8f78fe493895b8ce540ff1530d3ec8"
 
       define_method(:install) do
         bin.install "centrifugo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/centrifugal/centrifugo/releases/download/v6.10.5/centrifugo_6.10.5_darwin_arm64.tar.gz"
-      sha256 "93882ae6b3c98cd87a5bb487948f8e638e01463514146e0076375cee8fe472ea"
+      url "https://github.com/centrifugal/centrifugo/releases/download/v6.10.6/centrifugo_6.10.6_darwin_arm64.tar.gz"
+      sha256 "81d1cfaca60d3910d0e5ab678aa5b32ebc6251feda1afa9edb27c4f4f7a91997"
 
       define_method(:install) do
         bin.install "centrifugo"
@@ -28,22 +28,22 @@ class Centrifugo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/centrifugal/centrifugo/releases/download/v6.10.5/centrifugo_6.10.5_linux_amd64.tar.gz"
-      sha256 "5b6faa33973807f6f1703295c59d80f5bce728fb4586dcad686103eb10e778b2"
+      url "https://github.com/centrifugal/centrifugo/releases/download/v6.10.6/centrifugo_6.10.6_linux_amd64.tar.gz"
+      sha256 "c268d2a0afd5e9633aa48e460346c33b50d99a066d803bc79ba0eec8209fc26d"
       define_method(:install) do
         bin.install "centrifugo"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/centrifugal/centrifugo/releases/download/v6.10.5/centrifugo_6.10.5_linux_armv6.tar.gz"
-      sha256 "b962f0ec212be6f7dab7e372953267b9e18a0e47978868a813380d3d5988bc80"
+      url "https://github.com/centrifugal/centrifugo/releases/download/v6.10.6/centrifugo_6.10.6_linux_armv6.tar.gz"
+      sha256 "5df6344bab60af5c734e2c05c4e41c85627e53673114d40882ea549acd13009f"
       define_method(:install) do
         bin.install "centrifugo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/centrifugal/centrifugo/releases/download/v6.10.5/centrifugo_6.10.5_linux_arm64.tar.gz"
-      sha256 "9a0efd2e1dc152c696faf0d57635a42730891bf71e6934b817b3e0d09a5b6817"
+      url "https://github.com/centrifugal/centrifugo/releases/download/v6.10.6/centrifugo_6.10.6_linux_arm64.tar.gz"
+      sha256 "1baf2b427977602b11c0753525ee9506f6a0b1ac1b0a9d203fea769746ed5c0d"
       define_method(:install) do
         bin.install "centrifugo"
       end
